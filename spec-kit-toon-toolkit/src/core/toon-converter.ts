@@ -1,4 +1,4 @@
-import { encode, decode } from '@toon-format/toon';
+import { encode, decode } from './toon-encoder';
 
 export interface ToonOptions {
   delimiter?: ',' | '\t' | '|';
