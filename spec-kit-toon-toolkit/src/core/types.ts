@@ -142,4 +142,7 @@ export interface CLIOptions {
   force?: boolean;
   output?: string;
   config?: string;
+  stats?: boolean;
+  compare?: boolean;
+  input?: string;
 }
